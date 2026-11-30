@@ -1,6 +1,8 @@
 # XivLanguage
 
-<img src="images/icon.png" alt="XivLanguage JEDF icon" width="96">
+<p align="center">
+  <img src="images/icon.png" alt="XivLanguage JEDF icon" width="96">
+</p>
 
 Dalamud plugin for choosing the JEDF client language reported to the FFXIV server while continuing to use your current game localization.
 
